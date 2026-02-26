@@ -1,0 +1,25 @@
+# 忽略二进制和临时文件
+Binaries/
+Intermediate/
+Saved/
+DerivedDataCache/
+
+# 忽略 IDE 配置文件
+.vs/
+.idea/
+.vscode/
+*.sln
+*.suo
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+
+# 忽略插件的临时文件夹
+Plugins/*/Binaries/
+Plugins/*/Intermediate/
+
+# 忽略系统文件
+[Dd]esktop.ini
+$RECYCLE.BIN/
+Thumbs.db
